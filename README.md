@@ -1,2 +1,2 @@
-ammm my bio?
+ammm bio
 https://def4ik-dex.github.io/dexiis.github.io/
